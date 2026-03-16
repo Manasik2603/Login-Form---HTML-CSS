@@ -1,1 +1,0 @@
---adding result.py to commit.
